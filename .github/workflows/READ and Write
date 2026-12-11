@@ -1,0 +1,2 @@
+git remote add origin https://github.com/syedwaseemshah777/wdd-data-portal.git
+git push -u origin main
